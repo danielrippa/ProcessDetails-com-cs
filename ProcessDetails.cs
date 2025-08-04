@@ -21,8 +21,8 @@ namespace Process {
         var process = System.Diagnostics.Process.GetProcessById(processId);
 
         var processDetails = new {
-          Id = process.Id,
-          Name = process.ProcessName,
+          ProcessId = process.Id,
+          ProcessName = process.ProcessName,
           StartTime = process.StartTime.ToString("o"),
           Priority = process.PriorityClass.ToString(),
           SessionId = process.SessionId
